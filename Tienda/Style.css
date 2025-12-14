@@ -1,0 +1,150 @@
+/* DEFINICIÓN DE COLORES Y FUENTES */
+:root {
+    --color-principal: #007bff; /* Azul vibrante */
+    --color-fondo: #f8f9fa; /* Blanco muy claro */
+    --color-texto: #343a40; /* Gris oscuro */
+    --color-acento: #28a745; /* Verde para precio/botón */
+    --font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Estilos Generales */
+body {
+    font-family: var(--font-family);
+    margin: 0;
+    padding: 20px;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    text-align: center;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilos de Encabezado */
+h1 {
+    color: var(--color-principal);
+    margin-bottom: 30px;
+    font-size: 2.5em; /* Tamaño */
+    border-bottom: 3px solid var(--color-principal);
+    padding-bottom: 10px;
+    display: inline-block;
+}
+
+/* Estilos de la Cuadrícula de Productos (DIV) */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.product-card {
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    padding: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: left;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0, 123, 255, 0.15);
+}
+
+.product-card img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    padding: 10px;
+}
+
+.product-card h3 {
+    color: var(--color-principal);
+    margin-top: 0;
+    font-size: 1.5em;
+}
+
+.product-card p {
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+.product-card .price {
+    font-weight: bold;
+    color: #dc3545; /* Precio destacado en rojo */
+    font-size: 1.4em;
+    margin-top: 15px;
+    display: block;
+}
+
+/* Estilos del Formulario y Botones */
+.simple-form {
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between; /* Alinea botón y input */
+    align-items: center;
+}
+
+.quantity-input {
+    width: 60px;
+    padding: 8px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    text-align: center;
+    background-color: #e9ecef; /* Solo lectura */
+}
+
+.buy-btn {
+    background-color: var(--color-acento); /* Color de botón */
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    font-weight: 600;
+}
+
+.buy-btn:hover {
+    background-color: #1e7e34;
+}
+
+/* Sección de Enlaces (Footer) */
+.footer-links {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid #dee2e6;
+    margin-top: 40px;
+}
+
+.footer-links h2 {
+    color: var(--color-principal);
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+
+.footer-links ul {
+    list-style: none; /* Quitamos viñetas */
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.footer-links li a {
+    text-decoration: none;
+    color: var(--color-texto);
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.footer-links li a:hover {
+    color: var(--color-principal);
+}
